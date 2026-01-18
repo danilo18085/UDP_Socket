@@ -1,0 +1,5 @@
+Obe aplikacije se moraju pokrenuti preko terminala, jer zahtevaju argument.
+
+Potrebno je uneti samo jedan argument i to ip adresu lokalnog uređaja kome šaljemo poruke.
+Aplikacija radi samo unutar lokalne mreže tako da može da se unese ili lokalna ip adresa
+ili adresa "127.0.0.1" ukoliko se obe aplikacije pokreću na istom raćunaru.
